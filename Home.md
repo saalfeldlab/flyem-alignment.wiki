@@ -28,5 +28,60 @@ This is the inverse (rendering) transformation, but I'll order them here in the 
 | 33 | New | ( 2056542) | [40, 35, 35] : [31728, 2599, 28418] |
 | 34 | New | ( 2428178) | [174, 35, 35] : [31967, 2658, 29126] |
 
+## Stephan's slab offset parameters
+```
+-i '/slab-22/raw'
+-t 20
+-b 2086
+
+-i '/slab-23/raw'
+-t 4
+-b 2620
+
+-i '/slab-24/raw'
+-t 20
+-b 2909
+
+-i '/slab-25/raw'
+-t 2
+-b 2813
+
+-i '/slab-26/raw'
+-t 4
+-b 2840
+
+-i '/slab-27/raw'
+-t 0
+-b 2714
+
+-i '/slab-28/raw'
+-t 20
+-b 2613
+
+-i '/slab-29/raw'
+-t 20
+-b 2685
+
+-i '/slab-30/raw'
+-t 20
+-b 2648
+
+-i '/slab-31/raw'
+-t 20
+-b 2699
+
+-i '/slab-32/raw'
+-t 20
+-b 2688
+
+-i '/slab-33/raw'
+-t 20
+-b 2615
+
+-i '/slab-34/raw'
+-t 20
+-b 2674
+```
+
 ## Example
 ![DVID image data with transformed synapses](https://github.com/saalfeldlab/flyem-alignment/wiki/figs/xfmedSlabs_w_hemiBrainDvid.png "DVID image data with transformed synapses")
