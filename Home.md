@@ -27,3 +27,6 @@ This is the inverse (rendering) transformation, but I'll order them here in the 
 | 32 | ( 1620337) | [141, 35, 35] : [29903, 2672, 31599] |
 | 33 | ( 2056542) | [40, 35, 35] : [31728, 2599, 28418] |
 | 34 | ( 2428178) | [174, 35, 35] : [31967, 2658, 29126] |
+
+## Example
+![DVID image data with transformed synapses](https://github.com/saalfeldlab/flyem-alignment/wiki/figs/xfmedSlabs_w_hemiBrainDvid.png "DVID image data with transformed synapses")
