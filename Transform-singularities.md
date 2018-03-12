@@ -2,3 +2,8 @@
 
 ## Slab 27
 This slab seems to have the most singularities
+
+### An example outside of neuropil
+* In Gary's predictions ( 35261.0, 1747.0, 5933.0 )
+* Equivalent point in raw data Saalfeld convention ( 35261.0, 112.0, 5933.0 )
+* [It's approximate location in the dvid export](http://emdata3.int.janelia.org:8600/neuroglancer/#!{%27layers%27:{%27grayscale%27:{%27type%27:%27image%27_%27source%27:%27dvid://http://emdata3.int.janelia.org:8600/a89eb3af216a46cdba81204d8f954786/grayscale%27}}_%27navigation%27:{%27pose%27:{%27position%27:{%27voxelSize%27:[8_8_8]_%27voxelCoordinates%27:[20998.591796875_36608.65234375_6394.50830078125]}}_%27zoomFactor%27:5.926545765453689}_%27showSlices%27:false})
