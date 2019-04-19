@@ -1,7 +1,7 @@
 This page describes the different orientations of the hemibrain dataset.
 
 ## Dvid 
-The DVID dataset will be the "standard" / "canonical" orientation of the dataset.
+The Dvid dataset will be the "standard" / "canonical" orientation of the dataset.
 
 ### Pixel
 As described [here](https://github.com/janelia-flyem/hemibrain-dvid-ingestion-status/blob/master/hemibrain.md), the dataset is contained in the pixel interval with 
@@ -15,4 +15,17 @@ The volume has pixel spacing `8 x 8 x 8`nm.
 
 ## N5
 
+The n5 export of the hemibrain here:
+
+`/nrs/flyem/data/tmp/Z0115-22.export.n5/22-34`
+
+can be transformed to Dvid pixel space using the affine transform below.
+This transforms points from Dvid pixel space to N5 space:
+
+```
+0.0, 0.0, -1.0, 34427 
+1.0, 0.0, 0.0, 0.0
+0.0, 1.0, 0.0, 0.0
+0.0, 0.0, 0.0, 1.0
+```
 ## Reoriented "registration" space
