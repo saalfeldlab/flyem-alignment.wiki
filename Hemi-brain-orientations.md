@@ -11,7 +11,13 @@ As described [here](https://github.com/janelia-flyem/hemibrain-dvid-ingestion-st
 `max = [34427, 39725, 41394]`.
 
 ### Physical
-The volume has pixel spacing `8 x 8 x 8`nm.
+The volume has pixel spacing `8 x 8 x 8`nm, and as a result, points from `DvidPixel` can be transformed to points in `DvidPhysical(um)` by applying:
+```
+0.008, 0.0, 0.0, 0.0
+0.0, 0.008, 0.0, 0.0
+0.0, 0.0, 0.008, 0.0
+0.0, 0.0, 0.0, 1.0
+```
 
 ## N5
 
