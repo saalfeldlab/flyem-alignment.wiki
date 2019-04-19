@@ -34,3 +34,13 @@ This transforms points from Dvid pixel space to N5 space:
 0.0, 1.0, 0.0, 0.0
 0.0, 0.0, 0.0, 1.0
 ```
+
+## Affine to JRC2018
+An affine that does a decent job transporting `DvidPhysical(um)` to JRC2018F is :
+```
+1.1764000836511492, 0.055155343055786864, 0.03538023618835689, -170.52475089080767
+-0.06646000404339514, -0.41394144685829215, -1.4953538748443649, 395.24695439807454 
+0.07849688248531729, 1.4017401676798784, -0.4531492491797921, 41.30281469989984
+0.0, 0.0, 0.0, 1.0
+```
+Specifically, it transforms points in `JRC2018F` to `DvidPhysical(um)`.
