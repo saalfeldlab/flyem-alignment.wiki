@@ -28,4 +28,3 @@ This transforms points from Dvid pixel space to N5 space:
 0.0, 1.0, 0.0, 0.0
 0.0, 0.0, 0.0, 1.0
 ```
-## Reoriented "registration" space
