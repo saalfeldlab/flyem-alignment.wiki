@@ -35,6 +35,23 @@ This transforms points from Dvid pixel space to N5 space:
 0.0, 0.0, 0.0, 1.0
 ```
 
+## To registration space
+It was helpful to reorient the volume for registration so that the cardinal direction
+correspond approximately to the target template (JRC2018 in this case).
+
+The reoriented volume is located here:
+
+`/groups/saalfeld/public/flyem_tbars/tbar_render_20190304_reslice.nrrd`
+
+I'll call this "registration space"
+
+A transform from N5 space to registration space is:
+```
+0.0, 0.0, -0.008, 275.416
+0.008, 0.0, 0.0, 0.0,
+0.0, 0.008, 0.0, 0.0
+```
+
 ## Affine to JRC2018
 An affine that does a decent job transporting `DvidPhysical(um)` to JRC2018F is :
 ```
