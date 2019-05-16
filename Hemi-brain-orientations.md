@@ -45,7 +45,7 @@ The reoriented volume is located here:
 
 I'll call this "registration space"
 
-A transform from N5 space to registration space is:
+A transform from N5 pixel space to registration physical space is:
 ```
 0.0, 0.0, -0.008, 275.416
 0.008, 0.0, 0.0, 0.0,
