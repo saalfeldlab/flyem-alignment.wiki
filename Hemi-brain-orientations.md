@@ -52,7 +52,7 @@ A transform from N5 pixel space to registration physical space is:
 0.0, 0.008, 0.0, 0.0
 ```
 
-## Affine to JRC2018
+## Affine to JRC2018F
 An affine that does a decent job transporting `DvidPhysical(um)` to JRC2018F is :
 ```
 1.1764000836511492, 0.055155343055786864, 0.03538023618835689, -170.52475089080767
