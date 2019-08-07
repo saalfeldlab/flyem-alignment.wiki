@@ -3,6 +3,9 @@ This page describes the different orientations of the hemibrain dataset.
 ## Dvid 
 The Dvid dataset will be the "standard" / "canonical" orientation of the dataset.
 
+These synapses are in dvid physical space
+* `/groups/saalfeld/public/flyem_tbars/tbar_render_20190304.nrrd`
+
 ### Pixel
 As described [here](https://github.com/janelia-flyem/hemibrain-dvid-ingestion-status/blob/master/hemibrain.md), the dataset is contained in the pixel interval with 
 
