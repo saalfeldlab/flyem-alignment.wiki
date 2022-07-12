@@ -11,14 +11,15 @@ Experiments, data and results are:
 
 `/nrs/saalfeld/john/flyem_maleBrain/finetune2`
 
-A larger (91) set of landmarks. I'm being conservative here, only placing correspondences I'm sure about, and trying hard
-to avoid *any* substantial deformation.
+
+A larger (151) set of landmarks. Largely focused on the biggest errors in neuropil boundaries.
+
 
 ### First fine-tuning
 
 `/nrs/saalfeld/john/flyem_maleBrain/finetune`
 
-A larger (151) set of landmarks. Largely focused on the biggest errors in neuropil boundaries.
+A small (91) set of landmarks. I was being, only placing correspondences I'm sure about, and trying hard to avoid *any* substantial deformation.
 
 ### Automatic
 
